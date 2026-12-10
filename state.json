@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-10T03:47:47.017895+00:00",
+  "last_run_at": "2026-12-10T17:08:19.773988+00:00",
   "last_quote": {
-    "price": 49.119998931884766,
-    "timestamp": 1796874466,
+    "price": 46.189998626708984,
+    "timestamp": 1796922498,
     "source": "yahoo",
     "signal_type": "monthly",
-    "change_rate": -0.04203763244212522,
-    "action": "hold",
-    "buy_trigger_price": 47.68621456718445,
-    "sell_trigger_price": 55.377539497375494,
-    "reference_price": 51.275499534606936,
+    "change_rate": -0.09259679275933597,
+    "action": "buy",
+    "buy_trigger_price": 47.34025445365905,
+    "sell_trigger_price": 54.97577936553955,
+    "reference_price": 50.90349941253662,
     "all_rates": {
-      "daily": 0.019298616552778647,
-      "weekly": -0.019717420366290428,
-      "monthly": -0.04203763244212522
+      "daily": -0.05964984464349932,
+      "weekly": -0.06645378849374473,
+      "monthly": -0.09259679275933597
     },
     "all_actions": {
       "daily": "hold",
       "weekly": "hold",
-      "monthly": "hold"
+      "monthly": "buy"
     }
   },
   "fired_signals": [
@@ -693,6 +693,13 @@
       "action": "buy",
       "price": 46.900001525878906,
       "fired_at": "2026-12-07T19:11:02.503269+00:00"
+    },
+    {
+      "date": "2026-12-10",
+      "signal_type": "monthly",
+      "action": "buy",
+      "price": 46.189998626708984,
+      "fired_at": "2026-12-10T17:08:18.258061+00:00"
     }
   ],
   "users": {
