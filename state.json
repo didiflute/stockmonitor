@@ -1,19 +1,19 @@
 {
-  "last_run_at": "2026-12-18T16:55:54.580881+00:00",
+  "last_run_at": "2026-12-18T17:55:42.882300+00:00",
   "last_quote": {
-    "price": 53.32500076293945,
-    "timestamp": 1797612953,
+    "price": 52.95009994506836,
+    "timestamp": 1797616542,
     "source": "yahoo",
     "signal_type": "monthly",
-    "change_rate": 0.11436187123122021,
+    "change_rate": 0.10652736263390761,
     "action": "sell",
     "buy_trigger_price": 44.50282443237304,
     "sell_trigger_price": 51.68069934082031,
     "reference_price": 47.852499389648436,
     "all_rates": {
-      "daily": 0.03523592507374462,
-      "weekly": 0.15984429702586023,
-      "monthly": 0.11436187123122021
+      "daily": 0.027957710550596815,
+      "weekly": 0.15169002474574955,
+      "monthly": 0.10652736263390761
     },
     "all_actions": {
       "daily": "hold",
