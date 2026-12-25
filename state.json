@@ -1,8 +1,8 @@
 {
-  "last_run_at": "2026-12-24T23:31:53.924030+00:00",
+  "last_run_at": "2026-12-25T19:06:41.522407+00:00",
   "last_quote": {
     "price": 54.4900016784668,
-    "timestamp": 1798155113,
+    "timestamp": 1798225600,
     "source": "yahoo",
     "signal_type": "monthly",
     "change_rate": 0.10985345085824338,
@@ -763,6 +763,13 @@
       "action": "sell",
       "price": 54.4900016784668,
       "fired_at": "2026-12-24T19:18:10.680138+00:00"
+    },
+    {
+      "date": "2026-12-25",
+      "signal_type": "monthly",
+      "action": "sell",
+      "price": 54.4900016784668,
+      "fired_at": "2026-12-25T19:06:39.487088+00:00"
     }
   ],
   "users": {
